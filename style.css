@@ -1,0 +1,215 @@
+:root{
+    --pink:#FFC5E6;
+    --coral:#FF2644;
+    --scarlet:#D60000;
+    --neon:#FF257E;
+    --salmon:#FF85D0;
+
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: "inter",sans-serif;
+    color: var(--pink);
+    background: var(--salmon);
+    line-height: 1.6;
+}
+h1,h2, .logo{
+    font-family: "Poppins",sans-serif;
+    line-height: 1.2;
+
+}
+.site-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+}
+.logo{
+    font-size: 28px;
+    font-weight: 400;
+    color: #D60000;
+    text-decoration: none;
+}
+.logo span{
+    color: black;
+}
+nav a{
+    margin-left: 28px;
+    color: #D60000;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/*Sections*/
+
+
+section{
+    padding: 64px 8%;
+}
+.hero{
+    display: flex;
+    align-items: center ;
+    justify-content: space-between;
+    gap: 40px;
+}
+.hero-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero h1 {
+    color: #D60000;
+font-size: 56px;
+margin: 8px 0 16px ;
+
+}
+
+.eyebrow{
+    color: black;
+    font-weight: 600;
+    margin: 12 0 0 24px;
+}
+
+.hero h2{
+font-size: 32px;
+
+}
+.hero-photo{
+    
+    width: 100%;
+    max-width: 420px;
+    border-radius: 10%;
+}
+
+.button{
+    display: flex;
+    gap: 16px;
+    margin-top: 28px;
+}
+.score-btn,
+.btn{
+    display: inline-block;
+    padding: 20px 30px;
+    border: 2px solid var(--pink);
+    border-radius: 10px;
+    background: white;
+    color: var(--coral);
+    font-weight: 600;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+/*About*/
+.about{
+    background: var(--neon);
+
+}
+.about p{
+    max-width: 640px;
+}
+
+/*Contact*/
+
+.contact {
+    background: var(--scarlet);
+    color: white;
+    flex: 0 0 380px;
+    min-width: 0;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 24px;
+}
+
+.contact-form p {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-weight: 600;
+    font-size: 20px;
+    margin: 8px 0 20px;
+}
+
+.contact-form .design1,
+.contact-form .design2 {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.contact-form label {
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+.contact-form input {
+    width: 100%;
+    padding: 14px;
+    margin-top: 6px;
+    border: none;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.contact-form .btn {
+    margin-top: 20px;
+    align-self: flex-start;
+}
+#result {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    background: white;
+    color: var(--coral);
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 600;
+}
+/*site-footer*/
+.site-footer{
+    padding: 24px 8%;
+    text-align: center;
+    color: black;
+}
+
+
+/* Phone Design */
+
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-photo {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .contact-form {
+        max-width: 100%;
+    }
+
+    .site-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+}
